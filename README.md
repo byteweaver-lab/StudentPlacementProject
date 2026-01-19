@@ -21,6 +21,7 @@ This project analyzes the placement data of students using R. The dataset includ
   - Salary trends
 
 ## Folder Structure
+```r
 StudentPlacementProject/
 │
 ├── data/                # Contains the Placement CSV dataset
@@ -28,6 +29,7 @@ StudentPlacementProject/
 ├── scripts/             # R scripts for analysis
 ├── README.md            # Project overview
 └── .gitignore           # Git ignore file
+```
 
 ## Installation
 1. Install R and RStudio
