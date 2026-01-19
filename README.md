@@ -1,8 +1,8 @@
 # Student Placement Analysis Project
 - [Overview](#Overview)
 - [Features](#Features)
-- [Folder Structure](#Folder Structure)
-- [](#)
+- [Folder Structure](#Folder-Structure)
+- [Usage](#Usage)
 - [Author](#Author)
 
 ## Overview
@@ -37,6 +37,8 @@ StudentPlacementProject/
 install.packages(c("dplyr", "ggplot2", "tidyverse", "magrittr", "conflicted", 
                    "ggpubr", "crayon", "ggmosaic", "hrbrthemes", "wesanderson", 
                    "ggmisc", "RColorBrewer", "plotrix"))
+
+```
 
 ## Usage
 - Open the R scripts in RStudio
