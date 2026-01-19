@@ -17,3 +17,12 @@ This project analyzes the placement data of students using R. The dataset includ
 
 ## Folder Structure
 
+
+## Installation
+1. Install R and RStudio
+2. Install required packages:
+
+```r
+install.packages(c("dplyr", "ggplot2", "tidyverse", "magrittr", "conflicted", 
+                   "ggpubr", "crayon", "ggmosaic", "hrbrthemes", "wesanderson", 
+                   "ggmisc", "RColorBrewer", "plotrix"))
