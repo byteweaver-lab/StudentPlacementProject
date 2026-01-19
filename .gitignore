@@ -1,0 +1,14 @@
+# R temporary files
+.Rhistory
+.RData
+.Rproj.user
+
+# Plots folder
+plots/
+
+# Mac system files
+.DS_Store
+
+# Logs or temp files
+*.log
+
